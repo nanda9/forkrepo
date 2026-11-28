@@ -1,7 +1,8 @@
 #!/bin/bash
 ################################
-# Author: NANDA
+# Author: Abhishek
 # Version: v1
+#
 #
 #
 # This script will help users to communicate and retrieve information from GitHub
